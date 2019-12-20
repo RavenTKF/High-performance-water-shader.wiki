@@ -21,4 +21,8 @@ Color and light direction can be modified in inspector.
 
 <div align=center><img src="https://github.com/RavenTKF/High-performance-water-shader/blob/master/img/Inspector.png" width="256" height="512" /></div>
 
+LightColorSelf：Sun color
+LightDir：Sun Dir (Y means the distance between sun and water,it can effect water color)
+
+
 ***
